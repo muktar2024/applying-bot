@@ -1,0 +1,12 @@
+{
+  "first_name": "Matti",
+  "last_name": "Meikalainen",
+  "email": "matti@example.com",
+  "phone": "+358401234567",
+  "city": "Helsinki",
+  "country": "Finland",
+  "linkedin": "https://www.linkedin.com/in/example",
+  "website": "https://example.com",
+  "resume_path": "/absolute/path/to/resume.pdf",
+  "cover_letter": "I am interested in this role and available to start quickly."
+}
